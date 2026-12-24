@@ -2,8 +2,8 @@
   "item": {
     "id": "com.leap.velactrl.universal",
     "restype": "quick_app",
-    "name": "零·控",
-    "description": "零跑腕控小程序｜把车控装进手表和手环\n \n⚠️ 重要提醒：\n目前仅支持安卓手机！目前仅支持安卓手机！目前仅支持安卓手机！\n \n使用前需在安卓手机上安装并登录「零跑腕控」APP，小程序需配合该 APP 一起使用，暂不支持苹果手机。\n \n想忘带钥匙、手上拎着东西，或者只想抬手看一眼车辆状态？零跑腕控让小米手环、红米手表等穿戴设备变成你的随身车控终端。\n \n- 🔋 电量、续航、里程、车锁状态，抬腕即看\n- 🔓 解锁、上锁、寻车、鸣笛，常用操作直接点\n- 📶 蓝牙自动连接，手机和手表协同更方便\n- ⌚ 适配多种手表、手环机型，腕控页面简洁清晰\n- 🚗 通勤、逛街、找车、取快递时，少掏一次手机，多一份从容\n \n不用反复打开车机或手机 APP，关键状态和常用功能都在手腕上。\n\n车控不只是手机里的功能，也可以是抬手可及的便捷。",
+    "name": "腕上零控",
+    "description": "零跑腕控小程序｜把车控装进手表和手环\n \n⚠️ 重要提醒：\n目前仅支持安卓手机！目前仅支持安卓手机！目前仅支持安卓手机！\n \n使用前需在安卓手机上安装并登录「零跑腕控」APP，小程序需配合该 APP 一起使用，暂不支持苹果手机。\n \n想忘带钥匙、手上拎着东西，或者只想抬手看一眼车辆状态？零跑腕控让小米手环、红米手表等穿戴设备变成你的随身车控终端。\n \n- 🔋 电量、续航、里程、车锁状态，抬腕即看\n- 🔓 解锁、上锁、寻车、鸣笛，常用操作直接点\n- 📶 蓝牙自动连接，手机和手表协同更方便\n- ⌚ 适配多种手表、手环机型，腕控页面简洁清晰\n- 🚗 通勤、逛街、找车、取快递时，少掏一次手机，多一份从容\n \n不用反复打开车机或手机 APP，关键状态和常用功能都在手腕上。\n车控不只是手机里的功能，也可以是抬手可及的便捷！",
     "preview": [
       "media/31064.png",
       "media/31063.png",
@@ -24,86 +24,84 @@
   "downloads": {
     "xmrw5": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmrw5xring": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmrw6": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb10": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb10nfc": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb10p": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb11": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb11nfc": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb9": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmb9p": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmws3": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmws4xring": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmws441": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmws4": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmws541": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     },
     "xmws5": {
       "version": "3.2.12",
-      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk (1)",
+      "file_name": "downloads/零跑腕控-银河版式-3.2.12.rpk",
       "versionCode": 332
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
